@@ -1,0 +1,70 @@
+{
+  "manifest_version": 2,
+  "name": "__MSG_ext_name__",
+  "version": "1.14.2",
+  "description": "__MSG_ext_description__",
+  "default_locale": "en",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{dc8ca149-7f68-4f40-8f14-224b8e7eb22e}",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "120.0"
+    }
+  },
+  "icons": {
+    "48": "icon-48.png",
+    "96": "icon-96.png",
+    "128": "icon-128.png"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "browser_action": {
+    "default_icon": "icon.svg",
+    "default_title": "__MSG_action_title__",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.airbnb.com/*",
+        "*://*.airbnb.pt/*",
+        "*://*.airbnb.pl/*",
+        "*://*.airbnb.com.ua/*",
+        "*://*.airbnb.co.uk/*",
+        "*://*.airbnb.es/*",
+        "*://*.airbnb.fr/*",
+        "*://*.airbnb.it/*",
+        "*://*.airbnb.de/*",
+        "*://*.airbnb.cz/*",
+        "*://*.airbnb.gr/*",
+        "*://*.airbnb.nl/*",
+        "*://*.airbnb.at/*",
+        "*://*.airbnb.ch/*",
+        "*://*.airbnb.be/*",
+        "*://*.airbnb.dk/*",
+        "*://*.airbnb.se/*",
+        "*://*.airbnb.no/*",
+        "*://*.airbnb.fi/*",
+        "*://*.airbnb.ie/*",
+        "*://*.airbnb.hu/*",
+        "*://*.airbnb.ro/*",
+        "*://*.airbnb.ca/*",
+        "*://*.airbnb.com.au/*",
+        "*://*.airbnb.com.tr/*",
+        "*://*.airbnb.com.br/*",
+        "*://*.airbnb.mx/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}

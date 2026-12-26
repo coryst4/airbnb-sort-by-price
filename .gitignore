@@ -1,0 +1,5 @@
+# Збірка: sh build.sh складає її з src/
+*.xpi
+web-ext-artifacts/
+
+.DS_Store
