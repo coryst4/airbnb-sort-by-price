@@ -15,7 +15,8 @@ Waterfox too, from the same package.
 
 1. Search on Airbnb as usual: city, dates, guests, filters, map zoom.
 2. Press **Sort by price**, to the right of the Airbnb logo. On narrow windows
-   the button moves to the bottom-left corner.
+   the button moves to the bottom-left corner; on a phone it sits above Airbnb's
+   bottom menu.
 
    The toolbar button does the same: it opens a popup with **Sort by price** and
    **Results**, shows progress and **Stop** while a crawl is running, and says
@@ -221,7 +222,8 @@ The fit test uses the constant `BAR_RESERVE`, not the button's actual width: the
 button is narrower while collecting, and measuring it live made the bar hop
 between the logo and the corner on every state change. When it does not fit, the
 fallback is the **bottom-left** corner — the top right sits on the map, which the
-user is busy panning.
+user is busy panning. On phones (up to 743px) the button keeps `PHONE_BOTTOM` from the
+bottom edge, clear of Airbnb's menu and the "Map" pill, so it never takes their taps.
 
 There is never more than one floating button, for the same reason.
 
